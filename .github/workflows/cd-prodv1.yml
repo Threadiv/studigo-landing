@@ -1,0 +1,131 @@
+name: CD Production (prodv1)
+
+on:
+  push:
+    branches: [prodv1]
+  pull_request:
+    branches: [prodv1, dev]
+  workflow_dispatch:
+
+concurrency:
+  group: cd-prodv1-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: ESLint check
+        run: npm run lint
+
+      - name: Unit & UI smoke tests
+        run: npm test
+
+      - name: Production static bundle build
+        env:
+          GENERATE_SOURCEMAP: "false"
+        run: npm run build
+
+  build-and-push:
+    if: github.event_name != 'pull_request'
+    needs: [quality-gates]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      image_tag: sha-${{ steps.meta.outputs.short_sha }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: meta
+        run: echo "short_sha=$(git rev-parse --short=12 HEAD)" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push immutable container image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: Dockerfile
+          push: true
+          build-args: |
+            REACT_APP_CONTACT_ENDPOINT=${{ vars.REACT_APP_CONTACT_ENDPOINT || '' }}
+          tags: |
+            ghcr.io/threadiv/studigo-landing:sha-${{ steps.meta.outputs.short_sha }}
+            ghcr.io/threadiv/studigo-landing:prodv1
+          cache-from: type=gha,scope=studigo-landing
+          cache-to: type=gha,mode=max,scope=studigo-landing
+
+  update-gitops-infra:
+    if: github.event_name != 'pull_request'
+    needs: [build-and-push]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Threadiv/studigo-infra
+          ref: main
+          ssh-key: ${{ secrets.INFRA_DEPLOY_KEY }}
+          path: infra
+
+      - name: Update Kustomize image tag in studigo-infra
+        env:
+          NEW_TAG: ${{ needs.build-and-push.outputs.image_tag }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, re
+
+          new_tag = os.environ["NEW_TAG"]
+          kustomize_path = pathlib.Path("infra/apps/studigo-frontend/kustomization.yaml")
+          content = kustomize_path.read_text(encoding="utf-8")
+
+          pattern = r"(-\s*name:\s*ghcr\.io/threadiv/studigo-landing\s*\n\s*newTag:\s*)([^\n]+)"
+          updated, count = re.subn(pattern, rf"\g<1>{new_tag}", content)
+          if count != 1:
+              raise RuntimeError(f"Expected 1 image entry for ghcr.io/threadiv/studigo-landing, matched {count}")
+
+          kustomize_path.write_text(updated, encoding="utf-8")
+          PY
+
+      - name: Commit and push updated image tag to Threadiv/studigo-infra
+        working-directory: infra
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No tag changes to commit."
+            exit 0
+          fi
+          git add apps/studigo-frontend/kustomization.yaml
+          git commit -m "chore(cd): deploy studigo-landing ${{ needs.build-and-push.outputs.image_tag }}"
+          for attempt in 1 2 3; do
+            if git push origin main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
