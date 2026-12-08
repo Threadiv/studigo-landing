@@ -1,0 +1,16 @@
+{
+  "title": "Three Dedicated Apps, One Single Source of Truth",
+  "text": "Every role gets a purpose-built interface designed for clarity and speed — synchronized across web and mobile with zero clutter.",
+  "section": [
+    {
+      "title": "Studigo Admin Portal",
+      "content": "17 institutional ERP modules covering admissions, SIS, conflict-free routines, fee schedules, and 4-stage results release.",
+      "icon": "notes.svg"
+    },
+    {
+      "title": "Teacher & Student Apps",
+      "content": "Mobile apps for daily attendance, homework, syllabus tracking, exam halls, fee ledgers, and guardian-approved leave requests.",
+      "icon": "notes.svg"
+    }
+  ]
+}

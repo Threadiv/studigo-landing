@@ -1,0 +1,4 @@
+{
+  "title": "Security-First Identity Without SMS Dependency",
+  "text": "Studigo protects every institutional account with mandatory Passkey (WebAuthn/FIDO2) MFA for administrators, printable A4 physical credential slips with enforced first-login password replacement, separation of financial duties, and guardian consent controls for student workflows."
+}
