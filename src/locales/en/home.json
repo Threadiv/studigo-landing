@@ -1,0 +1,123 @@
+{
+  "hero": {
+    "badge": "30-Day Free Pilot Open",
+    "title1": "Modern School Management for Every",
+    "titleHighlight": "School, College, Kindergarten & Madrasa",
+    "title2": "in Bangladesh",
+    "subtitle": "Attendance, guardian messaging, fee ledgers, and routines in one clean platform. Try it free for 30 days with zero upfront cost.",
+    "ctaPilot": "Start 30-Day Pilot",
+    "ctaWa": "WhatsApp Demo",
+    "trust": [
+      "Bangla & English Interface",
+      "30-Day Free Pilot",
+      "Teacher & Guardian Apps",
+      "Dedicated Dhaka Support"
+    ]
+  },
+  "institutions": {
+    "badge": "Built for Every Campus",
+    "title": "Tailored for Four Institution Types",
+    "subtitle": "Select your institution category to review dedicated daily workflows.",
+    "cta": "Apply for Free Pilot",
+    "items": [
+      {
+        "id": "school",
+        "name": "School",
+        "role": "Principal & Admin",
+        "tagline": "Structured academic operations for Classes 1 to 10",
+        "desc": "Daily roll calls, homework, syllabus tracking, and automated marksheets.",
+        "points": [
+          "Fast mobile attendance with instant guardian notifications",
+          "Chapter-wise syllabus, class routine, and exam hall allocation",
+          "Faculty KPI tracking and daily staff check-ins",
+          "Automated tabulation sheets, GPA, and report cards"
+        ]
+      },
+      {
+        "id": "college",
+        "name": "College",
+        "role": "Principal & Department Heads",
+        "tagline": "Organized management for HSC and Degree campuses",
+        "desc": "Department-wise registers, lab & tuition invoicing, and circulars.",
+        "points": [
+          "Separate routines for Science, Humanities, and Business Studies",
+          "Tuition, lab, and club fee invoicing with digital receipts",
+          "Direct messaging with subject teachers and class mentors",
+          "Automated tracking for students needing academic attention"
+        ]
+      },
+      {
+        "id": "kindergarten",
+        "name": "Kindergarten",
+        "role": "Director & Founder",
+        "tagline": "Calm, transparent daily updates for parents",
+        "desc": "Classroom attendance, leave consent, and clear monthly fee records.",
+        "points": [
+          "Immediate arrival and absence alerts for guardians",
+          "Daily homework, academic calendar, and teacher messaging",
+          "Transparent monthly tuition ledgers and payment history",
+          "Adjustable Font & Display Scale inside the Guardian App"
+        ]
+      },
+      {
+        "id": "madrasa",
+        "name": "Madrasa",
+        "role": "Super & Muhtamim",
+        "tagline": "Bangla-first system for Alia, Qawmi, Hifz & Cadet Madrasas",
+        "desc": "Student hazira, Hifz progress, and accurate fee & donation ledgers.",
+        "points": [
+          "Simple Bangla interface designed for effortless staff adoption",
+          "Student hazira, leave requests, and Hifz/Kitab progress logs",
+          "Accurate monthly tuition, boarding, and chada accounting",
+          "Direct institutional notices to guardian smartphones"
+        ]
+      }
+    ]
+  },
+  "roles": {
+    "badge": "Role-Based Experience",
+    "title": "Focused Tools for Every Role",
+    "subtitle": "Clean, distraction-free workflows for admins, teachers, and guardians.",
+    "tabs": {
+      "admin": "Admin & Principal",
+      "teacher": "Teachers (Teacher App)",
+      "student": "Guardians & Students"
+    },
+    "data": {
+      "admin": [
+        { "title": "Campus Overview", "desc": "Monitor attendance, fee collection, and faculty activity in real time." },
+        { "title": "Passkey Security", "desc": "Hardware-backed WebAuthn/FIDO2 MFA and strict role permissions." },
+        { "title": "Instant Notice Board", "desc": "Publish exam rosters and holiday circulars to all guardians at once." },
+        { "title": "Clear Financial Ledgers", "desc": "Track tuition, lab fees, and pending dues without spreadsheets." }
+      ],
+      "teacher": [
+        { "title": "Fast Class Registers", "desc": "Submit period-wise roll calls in seconds and track daily progress." },
+        { "title": "Pending Task Alerts", "desc": "Review pending registers and at-risk students right on the home screen." },
+        { "title": "Quick Action Modules", "desc": "Access homework, marks, syllabus, materials, and exam halls in one tap." },
+        { "title": "Faculty Messaging", "desc": "Coordinate with colleagues and review student leave requests easily." }
+      ],
+      "student": [
+        { "title": "Attendance, GPA & Rank", "desc": "View 95.5% attendance, 5.00 GPA, and class rank immediately on home." },
+        { "title": "Fee Invoices & Receipts", "desc": "Inspect itemized dues, payment history, and instant digital receipts." },
+        { "title": "Teacher Messaging", "desc": "Message Class Teachers and Subject Teachers directly inside the app." },
+        { "title": "Font Scale & Language", "desc": "Switch EN/বাং and adjust text size comfortably inside Profile." }
+      ]
+    }
+  },
+  "steps": {
+    "badge": "Onboarding Process",
+    "title": "Start Your 30-Day Free Pilot in 3 Steps",
+    "items": [
+      { "num": "01", "title": "Pilot Registration", "desc": "Submit the short form or message your institution name on WhatsApp." },
+      { "num": "02", "title": "Setup & Training", "desc": "Our Dhaka team configures classes and trains your teachers for free." },
+      { "num": "03", "title": "30 Days Live Usage", "desc": "Evaluate the full platform with real staff and guardians at zero cost." }
+    ]
+  },
+  "ctaBanner": {
+    "badge": "Zero Upfront Cost",
+    "title": "Launch Your 30-Day Free Pilot Today",
+    "sub": "Schools, Colleges, Kindergartens, and Madrasas go live with our Dhaka team within 48 hours.",
+    "btnPilot": "Register for 30-Day Pilot",
+    "btnWa": "Chat on WhatsApp"
+  }
+}

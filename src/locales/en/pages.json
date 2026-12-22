@@ -1,0 +1,83 @@
+{
+  "featuresPage": {
+    "badge": "Platform Architecture",
+    "title": "Core Modules Across the Studigo Platform",
+    "subtitle": "Built for reliability, clarity, and institutional data governance.",
+    "groups": [
+      {
+        "title": "Studigo Teacher App",
+        "tag": "Mint & Emerald UI",
+        "items": [
+          "Faculty KPI points and performance summary",
+          "Period-wise Class Registers and daily progress bar",
+          "My Staff Check-In and Student Leave review",
+          "Notice Board, Pending Tasks, and At-Risk alerts",
+          "Homework, Marks, Syllabus, Materials, and Exam Halls",
+          "Faculty and department messaging"
+        ]
+      },
+      {
+        "title": "Studigo Student & Guardian App",
+        "tag": "Sky & Royal Blue UI",
+        "items": [
+          "Live Attendance (%), GPA, and Class Rank card",
+          "Tuition & lab fee summary with invoice breakdowns",
+          "Calendar, Syllabus, Exams, Results, and Homework",
+          "Direct Class Teacher and Subject Teacher chat",
+          "Guardian Profile, emergency contact, and Font Scale slider",
+          "Instant in-app EN | বাং language switcher"
+        ]
+      },
+      {
+        "title": "Studigo Admin Portal",
+        "tag": "Institutional ERP",
+        "items": [
+          "Tailored workspace for School, College, KG, and Madrasa",
+          "Logical multi-tenant isolation and immutable session IDs",
+          "Passkey (WebAuthn/FIDO2) MFA and Zero-SMS security",
+          "One-click campus notices and collection analytics"
+        ]
+      }
+    ],
+    "securityTitle": "Security & Institutional Governance",
+    "securityItems": [
+      { "title": "Passkey (WebAuthn / FIDO2)", "desc": "Hardware-backed administrator authentication with emergency recovery codes." },
+      { "title": "Strict Zero-SMS Policy", "desc": "Login OTPs, passwords, and recovery codes are never sent over SMS." },
+      { "title": "Multi-Tenant Isolation", "desc": "Every institution operates in a strictly isolated logical data boundary." }
+    ]
+  },
+  "studioPage": {
+    "badge": "Interactive App Studio",
+    "title": "Experience the Real Studigo Apps Live",
+    "subtitle": "Test Teacher roll calls, Guardian fee payments, messaging, and the live Font Scale slider.",
+    "guideTitle": "Interactive Workflows to Try",
+    "guides": [
+      { "app": "teacher", "screen": "attendance", "title": "Teacher App — Live Class Roll Call", "desc": "Tap Attendance on Class 9-A (Meghna) and submit to reach 100% progress." },
+      { "app": "student", "screen": "fees", "title": "Guardian App — Digital Fee Payment", "desc": "Pay BDT 4,500 for an instant receipt or expand invoice breakdowns." },
+      { "app": "student", "screen": "profile", "title": "Guardian Profile — Font Scale Slider", "desc": "Slide between Small, Medium, and Large to scale app text in real time." },
+      { "app": "admin", "screen": "home", "title": "Admin Portal — Notice Broadcast", "desc": "Switch institution types and test broadcasting a campus notice." }
+    ]
+  },
+  "contactPage": {
+    "badge": "Contact",
+    "aboutTitle": "About Studigo Technologies",
+    "aboutDesc": "Based in Dhaka, Bangladesh, Studigo Technologies builds dependable, privacy-first school management software for primary, junior secondary, secondary, college, kindergarten, and madrasa institutions.",
+    "helpline": "Helpline (Call)",
+    "whatsapp": "Official WhatsApp",
+    "supportEmail": "General Support",
+    "privacyEmail": "Privacy Team",
+    "locationVal": "Dhaka, Bangladesh (Sat–Thu, 9:00 AM – 8:00 PM)",
+    "waTitle": "Book a Live Demo on WhatsApp",
+    "waSub": "Share your institution type and name to message our Dhaka desk directly.",
+    "waBtn": "Message on WhatsApp",
+    "inquiryTitle": "Send a Direct Message",
+    "inquiryNamePlaceholder": "e.g., Md. Abdul Karim",
+    "inquiryEmailPlaceholder": "school@example.com",
+    "inquiryMessagePlaceholder": "Write your message...",
+    "inquirySent": "Thank you. Your message has been received and our team will respond shortly."
+  },
+  "privacyPage": {
+    "bnNotice": "",
+    "onThisPage": "On this page"
+  }
+}

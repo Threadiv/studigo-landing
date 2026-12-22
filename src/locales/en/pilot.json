@@ -1,0 +1,35 @@
+{
+  "badge": "30-Day Free Pilot",
+  "title": "30-Day Free Pilot Program",
+  "subtitle": "No upfront fees. Submit your details and our Dhaka team will contact you within 48 hours.",
+  "form": {
+    "instName": "Institution Name *",
+    "instPh": "e.g., Mirpur Model High School",
+    "instType": "Institution Type *",
+    "area": "District & Area / Thana *",
+    "areaPh": "e.g., Mirpur-10, Dhaka",
+    "students": "Approximate Students",
+    "contactName": "Contact Name *",
+    "contactPh": "e.g., Md. Abdul Karim",
+    "designation": "Designation",
+    "phone": "Mobile Number *",
+    "phonePh": "01XXXXXXXXX",
+    "email": "Email (Optional)",
+    "emailPh": "school@example.com",
+    "submit": "Complete 30-Day Pilot Registration"
+  },
+  "success": {
+    "title": "Your 30-Day Pilot Registration is Confirmed",
+    "refLabel": "Reference ID",
+    "desc": "Send your confirmation directly to our Dhaka onboarding team on WhatsApp for priority setup.",
+    "waBtn": "Confirm on WhatsApp",
+    "resetBtn": "Register Another Institution"
+  },
+  "faqTitle": "Frequently Asked Questions",
+  "faqs": [
+    { "q": "Is the 30-Day Free Pilot completely free?", "a": "Yes. You get 30 days of full access including campus setup, data import, and staff training at zero cost." },
+    { "q": "Does Studigo support Madrasas and Kindergartens?", "a": "Yes. We provide dedicated workflows for Alia, Qawmi, Hifz, and Cadet Madrasas as well as Kindergartens." },
+    { "q": "How is our institution data protected?", "a": "Studigo enforces multi-tenant isolation, Passkey MFA for admins, and a strict Zero-SMS security standard." },
+    { "q": "Do teachers need a desktop computer?", "a": "No. Teachers can complete attendance, homework, marks, and messaging from any Android or iOS smartphone." }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "studio": "App Studio",
+    "institutions": "Institutions",
+    "pilot": "30-Day Pilot",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "ctaPilot": "30-Day Pilot"
+  },
+  "a11y": {
+    "toggleMenu": "Toggle navigation menu",
+    "languageSwitcher": "Language Switcher",
+    "closeModal": "Close modal",
+    "whatsappFab": "WhatsApp Demo"
+  },
+  "whatsappModal": {
+    "title": "Book a Live Demo on WhatsApp",
+    "subtitle": "Share your institution type and name to message our Dhaka desk directly.",
+    "instType": "Institution Type *",
+    "instName": "Institution Name *",
+    "instPlaceholder": "e.g., Mirpur Model High School",
+    "cta": "Message on WhatsApp"
+  },
+  "footer": {
+    "desc": "Dependable, privacy-first school management platform for Schools, Colleges, Kindergartens, and Madrasas in Bangladesh.",
+    "links": "Navigation",
+    "inst": "Institutions",
+    "legal": "Contact & Legal",
+    "location": "Dhaka, Bangladesh",
+    "rights": "© 2026 Studigo Technologies (studigo.live). All rights reserved."
+  },
+  "phoneSwitcher": {
+    "teacher": "Teacher App",
+    "student": "Student & Guardian",
+    "admin": "Admin Portal",
+    "chipTeacher": "Roll Call Synced",
+    "chipStudent": "GPA 5.00 · 3rd",
+    "chipAdmin": "95.4% Present",
+    "chipAlert": "Guardian Alert"
+  },
+  "adminDemo": {
+    "title": "Principal Control Panel",
+    "school": "School",
+    "college": "College",
+    "kg": "KG",
+    "madrasa": "Madrasa",
+    "attendance": "Today's Attendance",
+    "feeCollection": "Monthly Fee Collection",
+    "broadcast": "Broadcast Campus Notice",
+    "broadcastToast": "Broadcast notice sent to all guardians."
+  },
+  "common": {
+    "explore": "Explore",
+    "applyPilot": "Apply for Free Pilot",
+    "sendMessage": "Send Message",
+    "sending": "Sending...",
+    "errorGeneric": "Sorry, we could not submit the form. Please try again."
+  }
+}
